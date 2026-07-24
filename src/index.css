@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;800&family=Fredoka:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Fredoka", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+  overflow: hidden;
+  overscroll-behavior: none;
+  touch-action: pan-y;
+  -webkit-tap-highlight-color: transparent;
+  background-color: #121212;
+  color: white;
+}
+
+#root {
+  width: 100%;
+  height: 100vh;
+  overflow-y: auto;
+  overflow-x: hidden;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+#root::-webkit-scrollbar {
+  display: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.neon-card {
+  background: rgba(30, 30, 30, 0.8);
+  backdrop-filter: blur(10px);
+  border-radius: 1.5rem;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.neon-card:hover, .neon-card:focus {
+  transform: scale(1.05);
+  border-color: #8A2BE2;
+  box-shadow: 0 0 20px #8A2BE2, inset 0 0 10px #8A2BE2;
+  outline: none;
+}
+
+.neon-card.focused {
+  transform: scale(1.05);
+  border-color: #107C10;
+  box-shadow: 0 0 30px #107C10, inset 0 0 15px #107C10;
+  z-index: 10;
+}
+
+.btn-admin {
+  background-color: #FFC107;
+  color: #121212;
+  font-weight: bold;
+  transition: all 0.2s;
+}
+.btn-admin:hover {
+  background-color: #FFD54F;
+  transform: scale(1.05);
+}
